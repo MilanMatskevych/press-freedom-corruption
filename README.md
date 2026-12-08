@@ -1,6 +1,6 @@
 # Press freedom and corruption
 
-Stata code for my MSc dissertation. It asks whether countries with more press freedom have less corruption, using two measures of corruption:
+Stata code for my undergraduate (BSc) dissertation, University of Warwick, 2026. It asks whether countries with more press freedom have less corruption, using two measures of corruption:
 
 - **perceived corruption**: Transparency International's Corruption Perceptions Index (CPI), and
 - **a procurement red flag**: the share of public tenders that receive only one bid (single-bid prevalence).
